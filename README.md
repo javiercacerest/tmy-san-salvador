@@ -2,7 +2,7 @@
 
 A reproducible workflow to build a Typical Meteorological Year (TMY) for San Salvador, El Salvador, using only open data, with every quality decision made explicit.
 
-At CEL, El Salvador's state-owned power utility, I processed TMY datasets for a solar PV feasibility study. This project builds a TMY from scratch with open sources.
+At CEL, El Salvador's state-owned power utility, I built TMY datasets for solar resource assessment by cleaning, validating and combining on-site pyranometer measurements with satellite irradiance data. This project builds a TMY from scratch with open sources.
 
 ## What the notebook does
 
