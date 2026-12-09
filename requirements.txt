@@ -1,0 +1,4 @@
+pvlib>=0.13
+pandas
+numpy
+matplotlib
